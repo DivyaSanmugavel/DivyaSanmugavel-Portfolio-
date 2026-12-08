@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOCIA Product Logo</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Orbitron:wght@600;700&display=swap');
+
+    body {
+      margin: 0;
+      padding: 50px;
+      background: transparent;
+      font-family: Arial, sans-serif;
+    }
+
+    .product-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      background: transparent;
+    }
+
+    /* Original SOCIA logo - do not modify */
+    .brand-logo {
+      width: 150px;
+      height: auto;
+      object-fit: contain;
+    }
+
+    /* Product name overlay */
+    .product-name {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: -1.5px;
+      color: #168A58;
+      /* Slightly overlap the original logo */
+      margin-left: -5px;
+      margin-top: 12px;
+      background: transparent;
+      white-space: nowrap;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="product-logo">
+
+    <img
+      src="./socia-logo.png"
+      alt="SOCIA"
+      class="brand-logo"
+    >
+
+    <span class="product-name">
+      HRM
+    </span>
+
+  </div>
+
+</body>
+</html>
