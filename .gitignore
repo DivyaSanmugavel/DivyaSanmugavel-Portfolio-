@@ -1,8 +1,4 @@
 
-# personal info
-/src/data/personal.js
-/public/
-
 # Logs
 logs
 *.log
